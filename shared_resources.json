@@ -1,0 +1,26 @@
+[
+  {
+    "id": "res-seed-1",
+    "title": "BEEE308L Midterm Formula Sheet",
+    "description": "A comprehensive cheat sheet covering AM, FM modulations, Nyquist rates, Shannon capacity, and block codes.",
+    "subject": "BEEE308L",
+    "sharedBy": "Raghav Krishnajrk",
+    "sharedByEmail": "raghav.krishnajrk@gmail.com",
+    "resourceType": "text",
+    "content": "=== COMMUNICATION SYSTEMS FORMULAS ===\n\n1. AM Modulation Index: m = (A_max - A_min) / (A_max + A_min)\n2. Shannon Capacity: C = B * log2(1 + SNR)\n3. Nyquist Rate: f_s = 2 * W\n4. Delta Modulation Step Size: Δ >= 2*pi*f_m*A / f_s\n5. Entropy: H(X) = -Σ P(x_i) * log2(P(x_i))",
+    "upvotes": 8,
+    "createdAt": "2026-06-18T02:18:22.204Z"
+  },
+  {
+    "id": "res-seed-2",
+    "title": "BMAT102L Laplace Transform Table",
+    "description": "A quick reference guide for common Laplace transforms and inverse transforms.",
+    "subject": "BMAT102L",
+    "sharedBy": "Aditya Kumar",
+    "sharedByEmail": "aditya.kumar@vit.edu",
+    "resourceType": "link",
+    "content": "https://archive.org/details/laplace-transforms-table-reference",
+    "upvotes": 12,
+    "createdAt": "2026-06-18T02:18:22.204Z"
+  }
+]
